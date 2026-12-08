@@ -1,16 +1,17 @@
 {
+  "framework": null,
+  "buildCommand": null,
+  "outputDirectory": "public",
   "cleanUrls": false,
-  "redirects": [
-    { "source": "/admin.html", "destination": "/", "permanent": false }
+  "rewrites": [
+    { "source": "/admin", "destination": "/api/admin" },
+    { "source": "/admin.html", "destination": "/api/admin" }
   ],
+  "functions": {
+    "api/admin.js": { "includeFiles": "private/**" }
+  },
   "headers": [
-    {
-      "source": "/data/(.*)",
-      "headers": [{ "key": "Cache-Control", "value": "no-cache, must-revalidate" }]
-    },
-    {
-      "source": "/images/(.*)",
-      "headers": [{ "key": "Cache-Control", "value": "public, max-age=86400" }]
-    }
+    { "source": "/data/(.*)", "headers": [{ "key": "Cache-Control", "value": "no-cache, must-revalidate" }] },
+    { "source": "/images/(.*)", "headers": [{ "key": "Cache-Control", "value": "public, max-age=86400" }] }
   ]
 }

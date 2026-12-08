@@ -1,35 +1,55 @@
-PUBLIER ECHA3IRI SUR VERCEL (via GitHub) - a faire une seule fois
-=================================================================
+ECHA3IRI : SITE + ADMIN EN LIGNE SUR VERCEL
+===========================================
 
-Ce dossier contient deja :
-- vercel.json  : reglages Vercel (donnees toujours a jour, admin.html bloque)
-- .gitignore   : admin.html n'est JAMAIS envoye sur GitHub ni en ligne
+Structure du depot
+  public/   le site visible par les clients (index.html, data/, images/)
+  private/  admin.html (JAMAIS servi directement)
+  api/      admin.js (sert l'admin apres mot de passe) et publish.js (bouton Publier)
+  vercel.json
 
-A) CONFIGURATION (une seule fois)
-1. Creez un compte sur github.com (gratuit).
-2. Installez "GitHub Desktop" (desktop.github.com) et connectez-vous.
-3. GitHub Desktop > File > Add local repository > choisissez CE dossier
-   (celui qui contient index.html). Si on vous propose "create a repository",
-   acceptez. Puis "Publish repository" et cochez "Keep this code private".
-4. Sur vercel.com : Sign up avec GitHub > Add New > Project > choisissez
-   le depot > Framework Preset : "Other" > Deploy.
-   (Aucune commande de build, dossier racine = /)
-5. Vercel vous donne une adresse xxx.vercel.app. Pour votre domaine :
-   Project > Settings > Domains > Add.
+Adresses
+  https://VOTRE-SITE.vercel.app/        la boutique
+  https://VOTRE-SITE.vercel.app/admin   l'admin (mot de passe obligatoire)
 
-B) APRES CHAQUE MODIFICATION DANS L'ADMIN
-1. Ouvrez admin.html dans Chrome ou Edge (depuis ce dossier).
-   Onglet "Publication" > "Connecter le dossier du site" (une seule fois,
-   le navigateur s'en souvient). Chaque changement s'ecrit alors dans le dossier.
-2. Ouvrez GitHub Desktop : les fichiers modifies apparaissent a gauche.
-3. Ecrivez un titre (ex: "Nouveau pack") > "Commit to main" > "Push origin".
-4. En 20-30 secondes, Vercel publie. Rien d'autre a faire.
+1) CONFIGURATION VERCEL (une seule fois)
+  Project > Settings > Environment Variables, pour Production :
+    ADMIN_USER       un identifiant (3+ caracteres), ex: soufiane
+    ADMIN_PASSWORD   un mot de passe LONG et unique (12+ caracteres, idealement 20+)
+    GITHUB_TOKEN     jeton GitHub (voir 2)
+  Puis Deployments > Redeploy (les variables ne s'appliquent qu'apres un nouveau deploiement).
+  Sans ADMIN_USER / ADMIN_PASSWORD, l'admin reste ferme (erreur 503) : c'est voulu.
 
-Astuce : bouton "Voir la boutique" dans l'admin = apercu avant publication.
+2) CREER LE JETON GITHUB (acces minimal)
+  GitHub > Settings > Developer settings > Personal access tokens > Fine-grained tokens
+  > Generate new token
+    - Resource owner : votre compte
+    - Expiration : 90 jours (mettez un rappel pour le renouveler)
+    - Repository access : "Only select repositories" > echa3iri-site UNIQUEMENT
+    - Permissions > Repository permissions > Contents : Read and write
+      (rien d'autre)
+  Copiez le jeton dans Vercel (GITHUB_TOKEN). Il n'apparait jamais dans le navigateur.
 
-C) EN CAS DE PROBLEME
-- Retour en arriere : Vercel > Deployments > une ancienne version > Promote.
-- Photo absente en ligne : verifiez qu'elle est bien dans le dossier images/
-  et qu'elle apparait dans GitHub Desktop avant le Push.
-- Les commandes restent dans le navigateur de l'admin : utilisez
-  "Sauvegarder les commandes" de temps en temps.
+3) UTILISATION
+  - Ouvrez /admin, entrez identifiant + mot de passe.
+  - Modifiez articles, packs, promos, photos. Le bouton "Voir la boutique" montre
+    les changements avant de publier (les nouvelles photos n'y apparaissent qu'apres publication).
+  - Cliquez "Publier" : l'admin envoie les changements au depot GitHub (un seul commit),
+    Vercel met le site en ligne en 20-30 secondes.
+  - Ne fermez pas la page avant d'avoir publie (les nouvelles photos ne sont gardees
+    qu'en memoire jusqu'a la publication).
+  - Ouvrez l'admin sur UN seul appareil a la fois : le dernier "Publier" ecrase les donnees.
+
+SECURITE (ce qui est en place)
+  - Mot de passe verifie cote serveur, en temps constant, avec 2 s de delai apres un echec.
+  - admin.html n'est pas dans le dossier public : impossible de le telecharger sans mot de passe.
+  - Le jeton GitHub reste dans les variables Vercel, jamais envoye au navigateur.
+  - Publication limitee a data/, images/, l/, feed.csv, sitemap.xml, robots.txt :
+    l'admin ne peut pas modifier index.html, le code ou la configuration.
+  - Protection CSRF (meme site + en-tete obligatoire), pas de cache, noindex, pas d'iframe.
+  - Recommande : Vercel > Firewall > ajouter une regle de limitation de debit sur /admin et /api/*,
+    et activer l'authentification a deux facteurs sur GitHub et Vercel.
+  - Si le mot de passe ou le jeton fuit : changez-le dans Vercel puis Redeploy,
+    et revoquez le jeton dans GitHub.
+
+UTILISATION LOCALE (facultatif)
+  Vous pouvez toujours ouvrir private/admin.html dans Chrome/Edge et connecter le dossier public/.
