@@ -17,4 +17,4 @@ Admin, onglets :
 Les commandes restent dans le navigateur de l'admin (jamais publiees). Utilisez "Sauvegarder les commandes" de temps en temps.
 Publiez le dossier chez un hebergeur statique SANS admin.html apres chaque changement.
 
-Publication automatique : voir GUIDE_VERCEL.txt (GitHub + Vercel). vercel.json et .gitignore sont deja prets.
+Publication automatique et admin en ligne : voir GUIDE_VERCEL.txt. Le site est dans public/, l'admin dans private/.
