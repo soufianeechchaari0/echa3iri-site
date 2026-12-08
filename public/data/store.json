@@ -787,41 +787,41 @@
    "id": "kexemple1",
    "n": [
     "باقة الاكتشاف",
-    "PACK BON ANNEE",
+    "PACK RAS L'AM",
     "Discovery Pack"
    ],
    "desc": [
-    "",
-    "Un exemple de pack : modifiez le titre, la descriptionDADASDASDet les photos dans l'admin, puis décochez « Masqué ».",
-    ""
+    " **✨ باقة 3 منتجات طبيعية — غير بـ 60 درهم ! ✨**\n جبنا ليكم **باقة 3 منتجات** من **الشاعري (ECHA3IRI)** لي فيها 3 ديال المنتجات الطبيعية والممتازة للدار:\n 🌿 **اللويزة المجففة (100 غرام):** لويزة نقية ومقادة، زوينة بزاف للأتاي والتيزان باش ترتاح وتهدّي المعدة.\n 🌱 **زريعة الكتان (250 غرام):** زريعة الكتان مفيدة بزاف للصحة والهضم، وتقدرو ديروها مع الماكلة أو الياغورت.\n ⚫ **حبة البركة / السانوج (200 غرام):** السانوج المعروف بفوائده الكثيرة، زوين للمناعة والصحة العامة.\n 💰 **الثمن: 60 درهم غير للباقة كاملة!**\n 📦 **الكمية محدودة** — صيفط لينا ميساج دابا باش تحجز الباقة ديالك قبل ما تسالي.",
+    "✨ PACK 3 PRODUITS NATURELS — GHIR B 60 DH ! ✨\nHna m3ak f Pack 3 dial الشاعري (ECHA3IRI) li fih 3 dial l-produits tabri3iyyin o zwinin bzzaf l-dar :\n🌿 Verveine séchée (100g) : l-lwiiza mnbba3a o m9ada, zwina bzzaf l-atay o l-tisane bach trta7 o t3awd tqad l-m3da.\n🌱 Graines de lin (250g) : zri3t l-kettan mzyana bzzaf l-s7a o l-hdim o tqder tdiroha m3a l-maakla wla l-yaourt.\n⚫ Graines de nigelle / Sanouj (200g) : l-sanouj l-m3rouf b fawa2id dialo o zwin l-mna3a o l-s7a 3amma.\n💰 Taman : 60 DH ghir l-pack kamel !\n📦 Quantité limitée — sft lina message daba bach t7jaz pack dialk 9bel ma yssali.",
+    "✨ PACK 3 PRODUITS NATURELS — GHIR B 60 DH ! ✨\n\nHna m3ak f Pack 3 dial الشاعري (ECHA3IRI) li fih 3 dial l-produits tabri3iyyin o zwinin bzzaf l-dar :\n🌿 Verveine séchée (100g) : l-lwiiza mnbba3a o m9ada, zwina bzzaf l-atay o l-tisane bach trta7 o t3awd tqad l-m3da.\n🌱 Graines de lin (250g) : zri3t l-kettan mzyana bzzaf l-s7a o l-hdim o tqder tdiroha m3a l-maakla wla l-yaourt.\n⚫ Graines de nigelle / Sanouj (200g) : l-sanouj l-m3rouf b fawa2id dialo o zwin l-mna3a o l-s7a 3amma.\n\n💰 Taman : 60 DH ghir l-pack kamel !\n📦 Quantité limitée — sft lina message daba bach t7جز pack dialk 9bel ma yssali."
    ],
    "bul": [
     "",
     "Livraison partout au Maroc\nPaiement à la livraison",
     ""
    ],
-   "img": "images/kexemple1-img-mxfa046j.jpg",
+   "img": "images/kexemple1-img-mxfb9en5.jpg",
    "img2": "",
    "img3": "",
    "items": [
     {
-     "pid": "p_epi_1",
+     "pid": "p_her_5",
      "q": 1
     },
     {
-     "pid": "p_epi_3",
+     "pid": "p_her_3",
      "q": 1
     },
     {
-     "pid": "p_epi_4",
+     "pid": "p_her_2",
      "q": 1
     }
    ],
-   "price": 90,
-   "old": 152,
+   "price": 60,
+   "old": 82,
    "end": "2026-12-11T22:36",
-   "hide": true
+   "hide": false
   }
  ],
- "version": 1796770790080
+ "version": 1796771883238
 }
