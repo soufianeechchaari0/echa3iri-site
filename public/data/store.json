@@ -26,7 +26,16 @@
    "clarity": ""
   },
   "dailyOn": "1",
-  "dealsPick": []
+  "dealsPick": [
+   "@kexemple1"
+  ],
+  "about": [
+   "",
+   "",
+   ""
+  ],
+  "reviewsDb": "",
+  "hiddenReviews": []
  },
  "categories": [
   {
@@ -91,7 +100,16 @@
    "price": 120,
    "color": "#c98a2b",
    "img": "images/p_cos_0.jpg",
-   "hide": false
+   "hide": false,
+   "desc": [
+    "",
+    "",
+    ""
+   ],
+   "promo": {
+    "price": "",
+    "end": 0
+   }
   },
   {
    "id": "p_cos_1",
@@ -105,7 +123,16 @@
    "price": 35,
    "color": "#4a3b2a",
    "img": "images/p_cos_1.jpg",
-   "hide": false
+   "hide": false,
+   "desc": [
+    "",
+    "",
+    ""
+   ],
+   "promo": {
+    "price": "",
+    "end": 0
+   }
   },
   {
    "id": "p_cos_2",
@@ -119,7 +146,16 @@
    "price": 40,
    "color": "#9a6b4b",
    "img": "images/p_cos_2.jpg",
-   "hide": false
+   "hide": false,
+   "desc": [
+    "",
+    "",
+    ""
+   ],
+   "promo": {
+    "price": "",
+    "end": 0
+   }
   },
   {
    "id": "p_cos_3",
@@ -133,7 +169,16 @@
    "price": 45,
    "color": "#d9798f",
    "img": "images/p_cos_3.jpg",
-   "hide": false
+   "hide": false,
+   "desc": [
+    "",
+    "",
+    ""
+   ],
+   "promo": {
+    "price": "",
+    "end": 0
+   }
   },
   {
    "id": "p_cos_4",
@@ -147,7 +192,16 @@
    "price": 30,
    "color": "#2b2b33",
    "img": "images/p_cos_4.jpg",
-   "hide": false
+   "hide": false,
+   "desc": [
+    "",
+    "",
+    ""
+   ],
+   "promo": {
+    "price": "",
+    "end": 0
+   }
   },
   {
    "id": "p_cos_5",
@@ -161,7 +215,16 @@
    "price": 70,
    "color": "#5b4a1f",
    "img": "images/p_cos_5.jpg",
-   "hide": false
+   "hide": false,
+   "desc": [
+    "",
+    "",
+    ""
+   ],
+   "promo": {
+    "price": "",
+    "end": 0
+   }
   },
   {
    "id": "p_epi_0",
@@ -175,7 +238,16 @@
    "price": 45,
    "color": "#a4562a",
    "img": "images/p_epi_0.jpg",
-   "hide": false
+   "hide": false,
+   "desc": [
+    "",
+    "",
+    ""
+   ],
+   "promo": {
+    "price": "",
+    "end": 0
+   }
   },
   {
    "id": "p_epi_1",
@@ -189,7 +261,16 @@
    "price": 50,
    "color": "#d2561f",
    "img": "images/p_epi_1.jpg",
-   "hide": false
+   "hide": false,
+   "desc": [
+    "",
+    "",
+    ""
+   ],
+   "promo": {
+    "price": "",
+    "end": 0
+   }
   },
   {
    "id": "p_epi_2",
@@ -203,7 +284,16 @@
    "price": 25,
    "color": "#a07a3c",
    "img": "images/p_epi_2.jpg",
-   "hide": false
+   "hide": false,
+   "desc": [
+    "",
+    "",
+    ""
+   ],
+   "promo": {
+    "price": "",
+    "end": 0
+   }
   },
   {
    "id": "p_epi_3",
@@ -217,7 +307,16 @@
    "price": 25,
    "color": "#e0a21b",
    "img": "images/p_epi_3.jpg",
-   "hide": false
+   "hide": false,
+   "desc": [
+    "",
+    "",
+    ""
+   ],
+   "promo": {
+    "price": "",
+    "end": 0
+   }
   },
   {
    "id": "p_epi_4",
@@ -231,7 +330,16 @@
    "price": 30,
    "color": "#8a4b25",
    "img": "images/p_epi_4.jpg",
-   "hide": false
+   "hide": false,
+   "desc": [
+    "",
+    "",
+    ""
+   ],
+   "promo": {
+    "price": "",
+    "end": 0
+   }
   },
   {
    "id": "p_epi_5",
@@ -245,7 +353,16 @@
    "price": 28,
    "color": "#c9a45c",
    "img": "images/p_epi_5.jpg",
-   "hide": false
+   "hide": false,
+   "desc": [
+    "",
+    "",
+    ""
+   ],
+   "promo": {
+    "price": "",
+    "end": 0
+   }
   },
   {
    "id": "p_her_0",
@@ -259,7 +376,16 @@
    "price": 20,
    "color": "#6b7f3a",
    "img": "images/p_her_0.jpg",
-   "hide": false
+   "hide": false,
+   "desc": [
+    "",
+    "",
+    ""
+   ],
+   "promo": {
+    "price": "",
+    "end": 0
+   }
   },
   {
    "id": "p_her_1",
@@ -273,7 +399,16 @@
    "price": 25,
    "color": "#7f9275",
    "img": "images/p_her_1.jpg",
-   "hide": false
+   "hide": false,
+   "desc": [
+    "",
+    "",
+    ""
+   ],
+   "promo": {
+    "price": "",
+    "end": 0
+   }
   },
   {
    "id": "p_her_2",
@@ -287,7 +422,16 @@
    "price": 22,
    "color": "#7a9a3a",
    "img": "images/p_her_2.jpg",
-   "hide": false
+   "hide": false,
+   "desc": [
+    "",
+    "",
+    ""
+   ],
+   "promo": {
+    "price": "",
+    "end": 0
+   }
   },
   {
    "id": "p_her_3",
@@ -301,7 +445,16 @@
    "price": 25,
    "color": "#8a5a2b",
    "img": "images/p_her_3.jpg",
-   "hide": false
+   "hide": false,
+   "desc": [
+    "",
+    "",
+    ""
+   ],
+   "promo": {
+    "price": "",
+    "end": 0
+   }
   },
   {
    "id": "p_her_4",
@@ -315,7 +468,16 @@
    "price": 20,
    "color": "#b08a2e",
    "img": "images/p_her_4.jpg",
-   "hide": false
+   "hide": false,
+   "desc": [
+    "",
+    "",
+    ""
+   ],
+   "promo": {
+    "price": "",
+    "end": 0
+   }
   },
   {
    "id": "p_her_5",
@@ -329,7 +491,16 @@
    "price": 35,
    "color": "#33332e",
    "img": "images/p_her_5.jpg",
-   "hide": false
+   "hide": false,
+   "desc": [
+    "",
+    "",
+    ""
+   ],
+   "promo": {
+    "price": "",
+    "end": 0
+   }
   },
   {
    "id": "p_cos_6",
@@ -616,12 +787,12 @@
    "id": "kexemple1",
    "n": [
     "باقة الاكتشاف",
-    "Pack Découverte (exemple)",
+    "PACK BON ANNEE",
     "Discovery Pack"
    ],
    "desc": [
     "",
-    "Un exemple de pack : modifiez le titre, la description et les photos dans l'admin, puis décochez « Masqué ».",
+    "Un exemple de pack : modifiez le titre, la descriptionDADASDASDet les photos dans l'admin, puis décochez « Masqué ».",
     ""
    ],
    "bul": [
@@ -629,27 +800,28 @@
     "Livraison partout au Maroc\nPaiement à la livraison",
     ""
    ],
-   "img": "",
+   "img": "images/kexemple1-img-mxfa046j.jpg",
    "img2": "",
    "img3": "",
    "items": [
     {
-     "pid": "p_cos_0",
+     "pid": "p_epi_1",
      "q": 1
     },
     {
-     "pid": "p_cos_1",
+     "pid": "p_epi_3",
      "q": 1
     },
     {
-     "pid": "p_cos_3",
+     "pid": "p_epi_4",
      "q": 1
     }
    ],
-   "price": 170,
-   "old": "",
-   "end": "",
+   "price": 90,
+   "old": 152,
+   "end": "2026-12-11T22:36",
    "hide": true
   }
- ]
+ ],
+ "version": 1796770790080
 }
