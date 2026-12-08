@@ -1,0 +1,16 @@
+{
+  "cleanUrls": false,
+  "redirects": [
+    { "source": "/admin.html", "destination": "/", "permanent": false }
+  ],
+  "headers": [
+    {
+      "source": "/data/(.*)",
+      "headers": [{ "key": "Cache-Control", "value": "no-cache, must-revalidate" }]
+    },
+    {
+      "source": "/images/(.*)",
+      "headers": [{ "key": "Cache-Control", "value": "public, max-age=86400" }]
+    }
+  ]
+}

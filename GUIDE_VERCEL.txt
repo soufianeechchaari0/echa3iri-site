@@ -1,0 +1,35 @@
+PUBLIER ECHA3IRI SUR VERCEL (via GitHub) - a faire une seule fois
+=================================================================
+
+Ce dossier contient deja :
+- vercel.json  : reglages Vercel (donnees toujours a jour, admin.html bloque)
+- .gitignore   : admin.html n'est JAMAIS envoye sur GitHub ni en ligne
+
+A) CONFIGURATION (une seule fois)
+1. Creez un compte sur github.com (gratuit).
+2. Installez "GitHub Desktop" (desktop.github.com) et connectez-vous.
+3. GitHub Desktop > File > Add local repository > choisissez CE dossier
+   (celui qui contient index.html). Si on vous propose "create a repository",
+   acceptez. Puis "Publish repository" et cochez "Keep this code private".
+4. Sur vercel.com : Sign up avec GitHub > Add New > Project > choisissez
+   le depot > Framework Preset : "Other" > Deploy.
+   (Aucune commande de build, dossier racine = /)
+5. Vercel vous donne une adresse xxx.vercel.app. Pour votre domaine :
+   Project > Settings > Domains > Add.
+
+B) APRES CHAQUE MODIFICATION DANS L'ADMIN
+1. Ouvrez admin.html dans Chrome ou Edge (depuis ce dossier).
+   Onglet "Publication" > "Connecter le dossier du site" (une seule fois,
+   le navigateur s'en souvient). Chaque changement s'ecrit alors dans le dossier.
+2. Ouvrez GitHub Desktop : les fichiers modifies apparaissent a gauche.
+3. Ecrivez un titre (ex: "Nouveau pack") > "Commit to main" > "Push origin".
+4. En 20-30 secondes, Vercel publie. Rien d'autre a faire.
+
+Astuce : bouton "Voir la boutique" dans l'admin = apercu avant publication.
+
+C) EN CAS DE PROBLEME
+- Retour en arriere : Vercel > Deployments > une ancienne version > Promote.
+- Photo absente en ligne : verifiez qu'elle est bien dans le dossier images/
+  et qu'elle apparait dans GitHub Desktop avant le Push.
+- Les commandes restent dans le navigateur de l'admin : utilisez
+  "Sauvegarder les commandes" de temps en temps.

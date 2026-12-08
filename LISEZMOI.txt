@@ -1,0 +1,20 @@
+ECHA3IRI - dossier du site (v6)
+===============================
+index.html   la boutique
+admin.html   l'administration (Chrome ou Edge, ne pas publier)
+data/        donnees ecrites par l'admin (store.json, store.js)
+images/      photos des articles
+l/           pages d'atterrissage pour les pubs (creees par l'admin)
+
+Admin, onglets :
+- Rapports            commandes, confirmees, livrees, produits vendus (collez le message WhatsApp du client)
+- Articles & categories  prix, photo, description, promo (aujourd'hui / 3 j / 7 j / 30 j / sans fin)
+- Promos du jour & Packs  fenetre « Offres du jour » (apres les cookies) + creation de packs (photos, titre, description, articles, prix, fin)
+- Landing pages       une page simple par produit pour les pubs
+- Avis                supprimer un commentaire
+- Publication         "Connecter le dossier du site" : chaque modification est ecrite dans ce dossier
+
+Les commandes restent dans le navigateur de l'admin (jamais publiees). Utilisez "Sauvegarder les commandes" de temps en temps.
+Publiez le dossier chez un hebergeur statique SANS admin.html apres chaque changement.
+
+Publication automatique : voir GUIDE_VERCEL.txt (GitHub + Vercel). vercel.json et .gitignore sont deja prets.
